@@ -1,0 +1,22 @@
+Lasso log1p (diperbaiki) MAE Mei: 4.348049391777571 | Lasso asli: 4.155634657704037
+Juni WAPE 20 zona utama lasso 16.463076116229683
+Juni WAPE 20 zona utama lag_168 19.916741653292764
+Juni cakupan K=10 statis 33.500014946629854
+Juni cakupan K=10 lag_1 37.86178851372848
+Juni cakupan K=10 lag_168 37.899261850008436
+Juni cakupan K=10 lasso 38.38860383530522
+Juni cakupan K=10 svm 37.509822071047736
+Juni cakupan K=10 oracle 39.376335855043315
+Juni cakupan K=20 statis 57.54292351809503
+Juni cakupan K=20 lag_1 61.19072860550079
+Juni cakupan K=20 lag_168 60.96594196864197
+Juni cakupan K=20 lasso 61.64886950097473
+Juni cakupan K=20 svm 60.76301477794646
+Juni cakupan K=20 oracle 62.362517695742135
+Juni cakupan K=50 statis 91.77150659893708
+Juni cakupan K=50 lag_1 92.18144461312784
+Juni cakupan K=50 lag_168 92.11898905266125
+Juni cakupan K=50 lasso 92.40575082259845
+Juni cakupan K=50 svm 91.65569690796933
+Juni cakupan K=50 oracle 92.77677421834464
+Juni total kota, prediksi mingguan: MAE 625.6986111111111 RMSE 966.5477175379277 WAPE 12.024109981572941
